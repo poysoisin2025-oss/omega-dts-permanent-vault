@@ -3,39 +3,58 @@
     "author": "Nopphadon Thongrueang (นายนพดล ทองเรือง)",
     "environment": "Local / Termux",
     "timestamps": {
-        "unix_epoch": 1797463825,
-        "utc_iso": "2026-12-16T23:30:25Z",
-        "bangkok_iso": "2026-12-17T06:30:25+07:00"
+        "unix_epoch": 1797464225,
+        "utc_iso": "2026-12-16T23:37:05Z",
+        "bangkok_iso": "2026-12-17T06:37:05+07:00"
     },
     "architecture_efficiency": {
-        "total_files_n": 1,
-        "tree_height_log2_n": 0,
+        "total_files_n": 2,
+        "tree_height_log2_n": 1,
         "tsc_sealing_complexity": "O(1)",
-        "tsc_generation_ns": 94154,
+        "tsc_generation_ns": 126769,
         "tsc_verified": true,
         "merkle_proof_complexity": "O(log n)",
-        "avg_proof_verify_ns": 923.0,
-        "efficiency_gain_ratio": "1 : 1 (Linear vs Logarithmic)"
+        "avg_proof_verify_ns": 11384.5
     },
     "tsc_certificate_o1": {
-        "tsc_id": "TSC-1EEBDDC610869BDCD750697A",
+        "tsc_id": "TSC-E15E31D48F7C5D6B71D7A623",
         "complexity": "O(1) Constant Time",
-        "bound_merkle_root": "cf0bd05c54040b40788278ce1ce7fe52c476b05b22d61ce44b7b4d7d1b8faec9",
-        "unix_epoch": 1797463825,
-        "utc_iso": "2026-12-16T23:30:25Z",
-        "hmac_sha512_seal": "af754e5575e4ba5e1b17c4ba7da7d982159d1fef0c14163e1c6018f934fa0118c6bdff843a5a884affdfe0371e91c133d66601a2897830d3cda3ea065080a27b",
-        "execution_time_ns": 94154
+        "bound_merkle_root": "aa49b968ffd98535a7dd530c5dc3bcbd3da4d5fc7602ce8fb8fe3e7c9d7647f5",
+        "unix_epoch": 1797464225,
+        "utc_iso": "2026-12-16T23:37:05Z",
+        "hmac_sha512_seal": "b977995e754a73a03e2c6c6e922e0837640011f5f2b8c6c73eb1a00e2064e38131f089d2875e00fde79ce2a75dbbc1886c5934a8a1176f78176377a06b149124",
+        "execution_time_ns": 126769
     },
-    "merkle_root": "cf0bd05c54040b40788278ce1ce7fe52c476b05b22d61ce44b7b4d7d1b8faec9",
+    "merkle_root": "aa49b968ffd98535a7dd530c5dc3bcbd3da4d5fc7602ce8fb8fe3e7c9d7647f5",
     "files": [
         {
             "index": 0,
+            "relative_path": "index.html",
+            "size_bytes": 4467,
+            "sha256": "25bc19edf7e9329bdcf04425d9f49e6615f7116cddcb8d5660e21bd7b3b61a43",
+            "proof_steps_log_n": 1,
+            "proof_verify_ns": 12000,
+            "merkle_proof": [
+                {
+                    "position": "right",
+                    "hash": "605173528f65851541faa99e1a4bc6c05ddaf5b98b4b7e7485c546fe922d5bbc"
+                }
+            ],
+            "self_verified": true
+        },
+        {
+            "index": 1,
             "relative_path": "omega_dts_auto.py",
-            "size_bytes": 11340,
-            "sha256": "cf0bd05c54040b40788278ce1ce7fe52c476b05b22d61ce44b7b4d7d1b8faec9",
-            "proof_steps_log_n": 0,
-            "proof_verify_ns": 923,
-            "merkle_proof": [],
+            "size_bytes": 9121,
+            "sha256": "605173528f65851541faa99e1a4bc6c05ddaf5b98b4b7e7485c546fe922d5bbc",
+            "proof_steps_log_n": 1,
+            "proof_verify_ns": 10769,
+            "merkle_proof": [
+                {
+                    "position": "left",
+                    "hash": "25bc19edf7e9329bdcf04425d9f49e6615f7116cddcb8d5660e21bd7b3b61a43"
+                }
+            ],
             "self_verified": true
         }
     ]
