@@ -1,0 +1,28 @@
+name: Omega-DTS 24/7 Permanent Automation
+on:
+  workflow_dispatch:
+  push:
+    paths-ignore:
+      - 'OMEGA_DTS_CERTIFICATE.json'
+      - 'OMEGA_DTS_CERTIFICATE.json.ots'
+  schedule:
+    - cron: '0 */6 * * *'
+permissions:
+  contents: write
+jobs:
+  permanent-audit-and-stamp:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install --upgrade pip opentimestamps-client
+      - run: python3 omega_dts_auto.py
+      - run: |
+          git config user.name "Omega-DTS Automated Bot"
+          git config user.email "omega-dts-bot@https://github.com"
+          git add OMEGA_DTS_CERTIFICATE.json OMEGA_DTS_CERTIFICATE.json.ots 00_master_baseline_2026.txt || true
+ใช้โค้ดอย่างระมัดระวัง
+git diff --staged --quiet || git commit -m "Auto-seal TSC O(1) & Bitcoin OTS [skip ci]"
+git push

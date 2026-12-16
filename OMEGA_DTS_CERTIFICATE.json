@@ -1,0 +1,42 @@
+{
+    "engine": "Omega-DTS 24/7 Cloud Permanent Engine (TSC O(1) + Merkle Proof O(log n))",
+    "author": "Nopphadon Thongrueang (นายนพดล ทองเรือง)",
+    "environment": "Local / Termux",
+    "timestamps": {
+        "unix_epoch": 1797463825,
+        "utc_iso": "2026-12-16T23:30:25Z",
+        "bangkok_iso": "2026-12-17T06:30:25+07:00"
+    },
+    "architecture_efficiency": {
+        "total_files_n": 1,
+        "tree_height_log2_n": 0,
+        "tsc_sealing_complexity": "O(1)",
+        "tsc_generation_ns": 94154,
+        "tsc_verified": true,
+        "merkle_proof_complexity": "O(log n)",
+        "avg_proof_verify_ns": 923.0,
+        "efficiency_gain_ratio": "1 : 1 (Linear vs Logarithmic)"
+    },
+    "tsc_certificate_o1": {
+        "tsc_id": "TSC-1EEBDDC610869BDCD750697A",
+        "complexity": "O(1) Constant Time",
+        "bound_merkle_root": "cf0bd05c54040b40788278ce1ce7fe52c476b05b22d61ce44b7b4d7d1b8faec9",
+        "unix_epoch": 1797463825,
+        "utc_iso": "2026-12-16T23:30:25Z",
+        "hmac_sha512_seal": "af754e5575e4ba5e1b17c4ba7da7d982159d1fef0c14163e1c6018f934fa0118c6bdff843a5a884affdfe0371e91c133d66601a2897830d3cda3ea065080a27b",
+        "execution_time_ns": 94154
+    },
+    "merkle_root": "cf0bd05c54040b40788278ce1ce7fe52c476b05b22d61ce44b7b4d7d1b8faec9",
+    "files": [
+        {
+            "index": 0,
+            "relative_path": "omega_dts_auto.py",
+            "size_bytes": 11340,
+            "sha256": "cf0bd05c54040b40788278ce1ce7fe52c476b05b22d61ce44b7b4d7d1b8faec9",
+            "proof_steps_log_n": 0,
+            "proof_verify_ns": 923,
+            "merkle_proof": [],
+            "self_verified": true
+        }
+    ]
+}
