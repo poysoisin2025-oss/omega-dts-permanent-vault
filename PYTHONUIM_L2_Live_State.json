@@ -5,5 +5,22 @@
   "pnc_token_address": "0xF2E246BB76DF876Cef8b38ae84130F4F55De395b",
   "pnc_supply": "1,000,000,000 PNC",
   "verifier_contract_address": "0x2946259E0334f33A064106302415aD3391BeD384",
-  "status": "LIVE & VERIFIED 100%"
+  "status": "LIVE & VERIFIED 100%",
+  "token_factory_address": "0xF2E246BB76DF876Cef8b38ae84130F4F55De395b",
+  "base_tokens": [
+    {
+      "name": "TS10-ODTS Utility Token",
+      "symbol": "TS10-ODTS",
+      "supply": "100,000,000",
+      "contract": "0x4F9DA333DCf4E5A53772791B95c161B2FC041859",
+      "role": "\u0e04\u0e48\u0e32\u0e18\u0e23\u0e23\u0e21\u0e40\u0e19\u0e35\u0e22\u0e21\u0e1b\u0e23\u0e30\u0e17\u0e31\u0e1a\u0e40\u0e27\u0e25\u0e32 \u03a9-DTS\u2122"
+    },
+    {
+      "name": "Akw13 NT26 Governance & Node",
+      "symbol": "AKW13-NT26",
+      "supply": "500,000,000",
+      "contract": "0xb839d80aC52E8Cba9fD27AdBA645231dF6839949",
+      "role": "\u0e2a\u0e34\u0e17\u0e18\u0e34\u0e4c\u0e2a\u0e21\u0e32\u0e0a\u0e34\u0e01\u0e41\u0e25\u0e30\u0e1e\u0e32\u0e23\u0e4c\u0e17\u0e40\u0e19\u0e2d\u0e23\u0e4c\u0e23\u0e31\u0e19\u0e42\u0e2b\u0e19\u0e14"
+    }
+  ]
 }
