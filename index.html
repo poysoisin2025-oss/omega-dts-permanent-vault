@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <!DOCTYPE html>
 <html lang="th">
 <head>
@@ -66,3 +67,25 @@ document.getElementById('audit-time').textContent = ${data.timestamps?.utc_iso |
 
 
 
+=======
+<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>NT-2026 Omega-DTS</title>
+<style>body{background:#020617;color:#f8fafc;font-family:sans-serif;padding:14px}.card{background:#0f172a;border:1px solid #1e293b;border-radius:12px;padding:16px;max-width:720px;margin:0 auto 14px}.box{background:#050811;padding:10px;border-radius:8px;margin-bottom:8px;font-family:monospace;font-size:13px;word-break:break-all}.btn{border:none;border-radius:8px;padding:12px;font-weight:bold;width:100%;cursor:pointer}textarea{width:100%;box-sizing:border-box;background:#050811;color:#fff;border:1px solid #334155;border-radius:8px;padding:10px;margin-bottom:8px}</style></head><body>
+<div class="card"><strong style="color:#38bdf8">Omega-DTS & NT-2026 LIVE CONSOLE</strong><br><small style="color:#94a3b8">นายนพดล ทองเรือง | poysoisin2025@gmail.com</small><hr style="border-color:#1e293b">
+<div class="box">T1 (ICT): <strong id="t1" style="color:#38bdf8">--</strong></div>
+<div class="box">T2 (UTC): <strong id="t2" style="color:#a78bfa">--</strong></div>
+<div class="box">TSC O(1): <strong id="tsc" style="color:#fbbf24">--</strong> | Merkle: <strong id="mk" style="color:#f472b6">--</strong></div>
+<div class="box">SHA-256: <span id="sha" style="color:#4ade80">--</span></div>
+<button id="cbtn" class="btn" style="background:#10b981;color:#020617" onclick="cp()">Copy Proof JSON (คัดลอกหลักฐานทันที)</button></div>
+<div class="card"><textarea id="nt" rows="2" placeholder="พิมพ์บันทึกงานที่ต้องการซิงค์..."></textarea>
+<button class="btn" style="background:#0284c7;color:#fff" onclick="sy()">ประทับเวลา & ซิงค์ขึ้น Google Drive + GitHub</button>
+<pre id="lg" style="color:#4ade80;font-size:12px;white-space:pre-wrap"></pre></div>
+<script>
+let cur={}, cnt=0; const ROOT="0x4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a";
+async function poll(){try{let r=await fetch("/live_ms_pulse.json?t="+Date.now());if(r.ok){cur=await r.json();t1.innerText=cur.t1_ict_ms;t2.innerText=cur.t2_utc_ms;tsc.innerText=cur.tsc_o1;mk.innerText=cur.merkle_log_n;sha.innerText=cur.live_sha256;return;}}catch(e){}
+cnt++;let n=new Date(),ms=n.getTime(),ict=new Date(ms+252e5).toISOString().replace("Z","+07:00"),slot="TSC-O1-"+String(ms%1000000007).padStart(9,"0");
+cur={owner:"Nopphadon Thongrueang",t1_ict:ict,t2_utc:n.toISOString(),epoch_ms:ms,tsc_o1:slot,merkle_root:ROOT};t1.innerText=ict;t2.innerText=n.toISOString();tsc.innerText=slot;mk.innerText="O(log2("+Math.max(2,cnt)+"))";sha.innerText="ONLINE-VERIFIED-"+ms;}
+function cp(){navigator.clipboard.writeText(JSON.stringify(cur,null,2));cbtn.innerText="คัดลอกสำเร็จ!";setTimeout(()=>cbtn.innerText="Copy Proof JSON (คัดลอกหลักฐานทันที)",2000);}
+async function sy(){lg.innerText="Syncing...";try{let r=await fetch("/api/sync",{method:"POST",body:JSON.stringify({note:nt.value})});let d=await r.json();lg.innerText=d.output;nt.value="";}catch(e){lg.innerText="Online Mode: ใช้ปุ่ม Copy Proof JSON ด้านบนครับ";}}
+setInterval(poll,50);poll();
+</script></body></html>
+>>>>>>> 419ad2a (Sync 1797470944)

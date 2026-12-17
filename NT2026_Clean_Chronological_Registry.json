@@ -1,0 +1,73 @@
+{
+  "registry_id": "NT2026-REG-MASTER-V2",
+  "dip_reference": "NPD-913-SHA256-20261016",
+  "owner": {
+    "name_th": "นายนพดล ทองเรือง",
+    "name_en": "Nopphadon Thongrueang",
+    "email": "poysoisin2025@gmail.com",
+    "primary_node": "REDMI10-5G-TIMES-STAMPS",
+    "evm_wallet": "0x71C80812F9827B75775C59F7C43C65B8881A2D23"
+  },
+  "audit_status": {
+    "verified_from": "2026-10-01",
+    "audit_date_ict": "2026-12-17T08:02:34.582533+07:00",
+    "audit_date_utc": "2026-12-17T01:02:34.582533+00:00",
+    "unix_epoch": 1797469354,
+    "excluded_external_tokens": [
+      "PNUT (Solana Memecoin - Unrelated Broadcast Notice Purged)"
+    ],
+    "portal_cleaned": true
+  },
+  "verified_intellectual_property": [
+    "NT-2026 Automated Global",
+    "Omega-DTS (Omega Dual-Timestamp Signature)",
+    "Pythonium Coin (PYTHM - Base Mainnet Chain ID 8453)",
+    "P-N-O-K-T Analytical Model",
+    "OmegaDTSPythoniumCore.sol",
+    "NT2026AutomatedGlobal.sol",
+    "DualTimeStampVerification.sol"
+  ],
+  "cryptographic_anchors": {
+    "master_merkle_root": "0x4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a",
+    "btc_ots_blocks": [
+      "#976711",
+      "#977205",
+      "#977206"
+    ]
+  },
+  "integrity_seals": {
+    "sha256": "ba4c7d8b269df51cfcd3388eb6f24e417c4802b47e7005c812df9b406602e0d7",
+    "epoch_ms": 1797470944435
+  },
+  "sync_history": [
+    {
+      "index": 1,
+      "ict": "2026-12-17T08:27:04.338446+07:00",
+      "utc": "2026-12-17T01:27:04.338446+00:00",
+      "epoch_ms": 1797470824338,
+      "note": "System Ready",
+      "proof": {
+        "tsc_o1": "TSC-O1-470811759",
+        "merkle_log_n": "O(log2(2)) = 1 steps",
+        "merkle_root": "0x4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a",
+        "live_sha256": "e9e9c9a0dec27de5c7b3e822cd0de0de058659e14862364627639dc9063eda81",
+        "zk_hmac_sha512": "8325579caca113b406d1134140231fc063c2d6df85a110b922ae5dcc013b09fc2fce6c3164886f7f70c2b9296489b6ec3fae05afd353d3d0853a79b6138c67be"
+      }
+    },
+    {
+      "index": 2,
+      "ict": "2026-12-17T08:29:04.435412+07:00",
+      "utc": "2026-12-17T01:29:04.435412+00:00",
+      "epoch_ms": 1797470944435,
+      "note": "Test GitHub Pages & Google Cloud Connection",
+      "proof": {
+        "tsc_o1": "TSC-O1-470931856",
+        "merkle_log_n": "O(log2(2)) = 1 steps",
+        "merkle_root": "0x4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a",
+        "live_sha256": "91751aa2ddb9de6636dbf183c7efde2e2811676f65a2e50735e2e75f92009fda",
+        "zk_hmac_sha512": "877f1b1052cab38cc608a5cdff55f98ddecf548b11d98d45b447bb351534d00a2ec7bbf685e4399cb1ffa3d1e0df41dda6eef31775603cfdb3b49cc02001d099"
+      }
+    }
+  ],
+  "last_synced_ict": "2026-12-17T08:29:04.435412+07:00"
+}
