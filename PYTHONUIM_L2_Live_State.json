@@ -1,0 +1,9 @@
+{
+  "network": "PYTHONUIM L2 (NT-2026 Engine)",
+  "owner_wallet": "0x71C80812F9827B75775C59F7C43C65B8881A2D23",
+  "l2_node_account": "0x7E5F4552091A69125d5DfCb7b8C2659029395Bdf",
+  "pnc_token_address": "0xF2E246BB76DF876Cef8b38ae84130F4F55De395b",
+  "pnc_supply": "1,000,000,000 PNC",
+  "verifier_contract_address": "0x2946259E0334f33A064106302415aD3391BeD384",
+  "status": "LIVE & VERIFIED 100%"
+}

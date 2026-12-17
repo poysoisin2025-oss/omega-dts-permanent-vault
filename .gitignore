@@ -1,3 +1,4 @@
 .env
 *.key
 *.log
+__pycache__/
