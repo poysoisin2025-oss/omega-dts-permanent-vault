@@ -4,7 +4,7 @@
   "l2_node_account": "0x7E5F4552091A69125d5DfCb7b8C2659029395Bdf",
   "pnc_token_address": "0xF2E246BB76DF876Cef8b38ae84130F4F55De395b",
   "pnc_supply": "1,000,000,000 PNC",
-  "verifier_contract_address": "0x2946259E0334f33A064106302415aD3391BeD384",
+  "verifier_contract_address": "0x0e096740489c8ae65f5984e10c0e9f7101f4ec1d",
   "status": "LIVE & VERIFIED 100%",
   "token_factory_address": "0xF2E246BB76DF876Cef8b38ae84130F4F55De395b",
   "base_tokens": [
@@ -22,5 +22,6 @@
       "contract": "0xb839d80aC52E8Cba9fD27AdBA645231dF6839949",
       "role": "\u0e2a\u0e34\u0e17\u0e18\u0e34\u0e4c\u0e2a\u0e21\u0e32\u0e0a\u0e34\u0e01\u0e41\u0e25\u0e30\u0e1e\u0e32\u0e23\u0e4c\u0e17\u0e40\u0e19\u0e2d\u0e23\u0e4c\u0e23\u0e31\u0e19\u0e42\u0e2b\u0e19\u0e14"
     }
-  ]
+  ],
+  "verifier_fee_model": "10 TS10-ODTS per Anchor (Zero-Holding)"
 }
